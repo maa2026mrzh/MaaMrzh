@@ -1,0 +1,365 @@
+{
+  "GobiStart": {
+    "action": "StartApp",
+    "package": "com.netease.mrzh",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "post_delay": 3000,
+    "next": ["GobiMain"]
+  },
+
+  "GobiMain": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "timeout": 600000,
+    "rate_limit": 300,
+    "on_error": ["ErrorSnap"],
+    "next": [
+      "GobiFinish",
+      "[JumpBack]PopupClose",
+      "[JumpBack]LoadingWait",
+      "[JumpBack]NetRetry",
+      "[JumpBack]DialogText",
+      "[JumpBack]Step01Talk",
+      "[JumpBack]Step02Move",
+      "[JumpBack]Step03Patrol",
+      "[JumpBack]Step04Talk",
+      "[JumpBack]Step05Storm",
+      "[JumpBack]Step06Move",
+      "[JumpBack]Step07Talk",
+      "[JumpBack]Step08Wave1",
+      "[JumpBack]Step09Wave2",
+      "[JumpBack]Step10Wave3",
+      "[JumpBack]Step11Wave4",
+      "[JumpBack]Step12MiniBoss",
+      "[JumpBack]Step13Move",
+      "[JumpBack]Step14FinalBoss",
+      "[JumpBack]FightCheck",
+      "[JumpBack]GuideLeft",
+      "[JumpBack]GuideCenter",
+      "[JumpBack]GuideRight",
+      "[JumpBack]MoveUp"
+    ]
+  },
+
+  "GobiFinish": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [300, 100, 1000, 420],
+        "expected": ["胜利", "任务完成", "结算", "获得奖励", "挑战时长"]
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": []
+  },
+
+  "Step01Talk": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "和拉扎罗夫交谈，了解任务目标"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActTalkAdvance"]
+  },
+
+  "Step02Move": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "继续前进，深入戈壁"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActMoveToward"]
+  },
+
+  "Step03Patrol": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "击败巡逻佣兵"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActBowOrFlame"]
+  },
+
+  "Step04Talk": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "了解下一步行动目标"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActTalkAdvance"]
+  },
+
+  "Step05Storm": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "击败守卫佣兵，和拉扎罗夫一起突入沙堡"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActStormPhase"]
+  },
+
+  "Step06Move": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "前往中心建筑寻找娜塔莎"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActMoveToward"]
+  },
+
+  "Step07Talk": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "娜塔莎不见踪影|难民似乎有话要说"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActTalkAdvance"]
+  },
+
+  "Step08Wave1": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "第2波感染者即将来临"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActTacticHold"]
+  },
+
+  "Step09Wave2": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "第3波感染者即将来临"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActTacticHold"]
+  },
+
+  "Step10Wave3": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "第4波感染者即将来临"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActTacticHold"]
+  },
+
+  "Step11Wave4": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "击败不断袭来的感染者，保护"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActOuterFire"]
+  },
+
+  "Step12MiniBoss": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "击败特殊感染体"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActRightFire"]
+  },
+
+  "Step13Move": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "前往戈壁最深处，和拉扎罗夫会合"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActMoveToward"]
+  },
+
+  "Step14FinalBoss": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [30, 30, 420, 140],
+        "expected": "佣兵挟持了娜塔莎，不要轻举妄动"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": { "format": "png" }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActFinalBoss"]
+  },
+
+  "ActTalkAdvance": {
+    "action": "Click",
+    "target": [804, 487],
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "post_delay": 600,
+    "next": []
+  },
+
+  "ActMoveToward": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["GuideLeft", "GuideCenter", "GuideRight", "MoveUp"]
+  },
+
+  "ActBowOrFlame": {
+    "action": "LongPress",
+    "target": [1271, 341],
+    "duration": 1500,
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["StepSnap"]
+  },
+
+  "ActStormPhase": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActOuterFire"]
+  },
+
+  "ActTacticHold": {
+    "action": "Click",
+    "target": [1428, 226],
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "post_delay": 400,
+    "next": ["ActFlameLeft"]
+  },
+
+  "ActFinalBoss": {
+    "action": "LongPress",
+    "target": [1476, 378],
+    "duration": 8300,
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["StepSnap"]
+  },
+
+  "FightCheck": {
+    "recognition": {
+      "type": "ColorMatch",
+      "param": {
+        "roi": [880, 260, 400, 140],
+        "method": 40,
+        "lower": [0, 140, 100],
+        "upper": [12, 255, 255],
+        "count": 30,
+        "connected": false
+      }
+    },
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "next": ["ActFlameLeft"]
+  }
+}
