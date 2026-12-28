@@ -15,12 +15,10 @@
     "timeout": -1,
     "rate_limit": 1000,
     "next": [
+      "[JumpBack]ObsCall",
       "[JumpBack]ObsDialog",
       "[JumpBack]ObsFinish",
-      "[JumpBack]ObsStageA",
-      "[JumpBack]ObsStageB",
-      "[JumpBack]ObsStageC",
-      "[JumpBack]ObsStageD",
+      "[JumpBack]ObsStage",
       "ObsTick",
       "ObsStop"
     ]
@@ -50,6 +48,35 @@
     "post_wait_freezes": 0,
     "pre_delay": 0,
     "post_delay": 0,
+    "max_hit": 1,
+    "next": []
+  },
+  "ObsCall": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          30,
+          70,
+          400,
+          110
+        ],
+        "expected": [
+          "召集队友"
+        ]
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 3,
     "next": []
   },
   "ObsDialog": {
@@ -117,7 +144,7 @@
     "max_hit": 3,
     "next": []
   },
-  "ObsStageA": {
+  "ObsStage": {
     "recognition": {
       "type": "OCR",
       "param": {
@@ -127,7 +154,7 @@
           400,
           110
         ],
-        "expected": "拉扎罗夫交谈|了解任务目|继续前进|深入戈壁|击败巡逻佣兵|了解下一步行动目标"
+        "expected": "拉扎罗夫交谈|了解任务目|继续前进|深入戈壁|击败巡逻佣兵|了解下一步行动目标|击败守卫佣兵|突入沙堡|前往中心建筑|寻找娜塔莎|娜塔莎不见踪影|难民似乎有话要说|第2波感染者|第3波感染者|第4波感染者|击败不断袭来的感染者|保护|击败特殊感染体|前往戈壁最深处|和拉扎罗夫会合|佣兵挟持|不要轻举妄动|召集队友"
       }
     },
     "action": {
@@ -140,85 +167,7 @@
     "post_wait_freezes": 0,
     "pre_delay": 0,
     "post_delay": 0,
-    "max_hit": 6,
-    "next": []
-  },
-  "ObsStageB": {
-    "recognition": {
-      "type": "OCR",
-      "param": {
-        "roi": [
-          30,
-          70,
-          400,
-          110
-        ],
-        "expected": "击败守卫佣兵|突入沙堡|前往中心建筑|寻找娜塔莎|娜塔莎不见踪影|难民似乎有话要说"
-      }
-    },
-    "action": {
-      "type": "Screencap",
-      "param": {
-        "format": "png"
-      }
-    },
-    "pre_wait_freezes": 0,
-    "post_wait_freezes": 0,
-    "pre_delay": 0,
-    "post_delay": 0,
-    "max_hit": 6,
-    "next": []
-  },
-  "ObsStageC": {
-    "recognition": {
-      "type": "OCR",
-      "param": {
-        "roi": [
-          30,
-          70,
-          400,
-          110
-        ],
-        "expected": "第2波感染者|第3波感染者|第4波感染者|击败不断袭来的感染者|保护"
-      }
-    },
-    "action": {
-      "type": "Screencap",
-      "param": {
-        "format": "png"
-      }
-    },
-    "pre_wait_freezes": 0,
-    "post_wait_freezes": 0,
-    "pre_delay": 0,
-    "post_delay": 0,
-    "max_hit": 4,
-    "next": []
-  },
-  "ObsStageD": {
-    "recognition": {
-      "type": "OCR",
-      "param": {
-        "roi": [
-          30,
-          70,
-          400,
-          110
-        ],
-        "expected": "击败特殊感染体|前往戈壁最深处|和拉扎罗夫会合|佣兵挟持|不要轻举妄动"
-      }
-    },
-    "action": {
-      "type": "Screencap",
-      "param": {
-        "format": "png"
-      }
-    },
-    "pre_wait_freezes": 0,
-    "post_wait_freezes": 0,
-    "pre_delay": 0,
-    "post_delay": 0,
-    "max_hit": 4,
+    "max_hit": 14,
     "next": []
   }
 }

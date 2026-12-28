@@ -36,6 +36,7 @@
       "[JumpBack]Step10Wave3",
       "[JumpBack]Step11Wave4",
       "[JumpBack]Step12MiniBoss",
+      "[JumpBack]StepCallTeam",
       "[JumpBack]Step13Move",
       "[JumpBack]Step14FinalBoss"
     ]
@@ -400,6 +401,27 @@
     "next": [
       "ActRightFire"
     ]
+  },
+  "StepCallTeam": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          30,
+          70,
+          400,
+          110
+        ],
+        "expected": [
+          "召集队友"
+        ]
+      }
+    },
+    "action": "Click",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "post_delay": 800,
+    "next": []
   },
   "Step13Move": {
     "recognition": {
