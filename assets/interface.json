@@ -1,43 +1,45 @@
 {
-  "interface_version": 2,
-  "name": "MaaMrzh",
-  "label": "明日之后日常",
-  "version": "0.2.1",
-  "github": "https://github.com/maa2026mrzh/MaaMrzh",
-  "controller": [
-    {
-      "name": "Android",
-      "type": "Adb",
-      "display_short_side": 720
-    }
-  ],
-  "resource": [
-    {
-      "name": "Default",
-      "path": ["./resource"]
-    }
-  ],
-  "task": [
-    {
-      "name": "戈壁日常-完整",
-      "entry": "GobiStart",
-      "default_check": true
-    },
-    {
-      "name": "调试1-对话推进",
-      "entry": "DebugDialog"
-    },
-    {
-      "name": "调试2-摇杆方向",
-      "entry": "DebugMove"
-    },
-    {
-      "name": "调试3-锚点识别",
-      "entry": "DebugAnchor"
-    },
-    {
-      "name": "调试4-战斗循环",
-      "entry": "DebugFight"
-    }
-  ]
+    "interface_version": 2,
+    "name": "MaaMrzh",
+    "label": "明日之后日常",
+    "version": "0.2.2",
+    "github": "https://github.com/maa2026mrzh/MaaMrzh",
+    "controller": [
+        {
+            "name": "Android",
+            "type": "Adb",
+            "display_short_side": 720
+        }
+    ],
+    "resource": [
+        {
+            "name": "Default",
+            "path": [
+                "./resource"
+            ]
+        }
+    ],
+    "task": [
+        {
+            "name": "戈壁日常-完整",
+            "entry": "GobiStart",
+            "default_check": true
+        },
+        {
+            "name": "调试1-对话推进",
+            "entry": "DebugDialog"
+        },
+        {
+            "name": "调试2-摇杆方向",
+            "entry": "DebugMove"
+        },
+        {
+            "name": "调试3-锚点识别",
+            "entry": "DebugAnchor"
+        },
+        {
+            "name": "调试4-战斗循环",
+            "entry": "DebugFight"
+        }
+    ]
 }

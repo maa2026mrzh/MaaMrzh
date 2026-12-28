@@ -5,20 +5,25 @@
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "post_delay": 3000,
-    "next": ["GobiMain"]
+    "next": [
+      "GobiMain"
+    ]
   },
-
   "GobiMain": {
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "timeout": 600000,
     "rate_limit": 300,
-    "on_error": ["ErrorSnap"],
+    "on_error": [
+      "ErrorSnap"
+    ],
     "next": [
       "GobiFinish",
       "[JumpBack]PopupClose",
       "[JumpBack]LoadingWait",
       "[JumpBack]NetRetry",
+      "[JumpBack]AnchorDistNear",
+      "[JumpBack]AnchorDistFar",
       "[JumpBack]Step01Talk",
       "[JumpBack]Step02Move",
       "[JumpBack]Step03Patrol",
@@ -32,312 +37,489 @@
       "[JumpBack]Step11Wave4",
       "[JumpBack]Step12MiniBoss",
       "[JumpBack]Step13Move",
-      "[JumpBack]Step14FinalBoss",
-      "[JumpBack]AnchorDistNear",
-      "[JumpBack]AnchorDistFar"
+      "[JumpBack]Step14FinalBoss"
     ]
   },
-
   "GobiFinish": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [300, 100, 680, 320],
-        "expected": ["胜利", "任务完成", "结算", "获得奖励", "挑战时长"]
+        "roi": [
+          300,
+          100,
+          680,
+          320
+        ],
+        "expected": [
+          "胜利",
+          "任务完成",
+          "结算",
+          "获得奖励",
+          "挑战时长"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "next": []
   },
-
   "Step01Talk": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["拉扎罗夫交谈", "了解任务目"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "拉扎罗夫交谈",
+          "了解任务目"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActTalkAdvance"]
+    "next": [
+      "AnchorDistNear",
+      "AnchorDistFar"
+    ]
   },
-
   "Step02Move": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["继续前进", "深入戈壁"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "继续前进",
+          "深入戈壁"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActMoveToward"]
+    "next": [
+      "ActMoveToward"
+    ]
   },
-
   "Step03Patrol": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["击败巡逻佣兵"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "击败巡逻佣兵"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActBowOrFlame"]
+    "next": [
+      "ActBowOrFlame"
+    ]
   },
-
   "Step04Talk": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["了解下一步行动目标"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "了解下一步行动目标"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActTalkAdvance"]
+    "next": [
+      "ActTalkAdvance"
+    ]
   },
-
   "Step05Storm": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["击败守卫佣兵", "突入沙堡"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "击败守卫佣兵",
+          "突入沙堡"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActStormPhase"]
+    "next": [
+      "ActStormPhase"
+    ]
   },
-
   "Step06Move": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["前往中心建筑", "寻找娜塔莎"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "前往中心建筑",
+          "寻找娜塔莎"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActMoveToward"]
+    "next": [
+      "ActMoveToward"
+    ]
   },
-
   "Step07Talk": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["娜塔莎不见踪影", "难民似乎有话要说"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "娜塔莎不见踪影",
+          "难民似乎有话要说"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActTalkAdvance"]
+    "next": [
+      "ActTalkAdvance"
+    ]
   },
-
   "Step08Wave1": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["第2波感染者"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "第2波感染者"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActTacticHold"]
+    "next": [
+      "ActTacticHold"
+    ]
   },
-
   "Step09Wave2": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["第3波感染者"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "第3波感染者"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActTacticHold"]
+    "next": [
+      "ActTacticHold"
+    ]
   },
-
   "Step10Wave3": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["第4波感染者"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "第4波感染者"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActTacticHold"]
+    "next": [
+      "ActTacticHold"
+    ]
   },
-
   "Step11Wave4": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["击败不断袭来的感染者", "保护"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "击败不断袭来的感染者",
+          "保护"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActOuterFire"]
+    "next": [
+      "ActOuterFire"
+    ]
   },
-
   "Step12MiniBoss": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["击败特殊感染体"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "击败特殊感染体"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActRightFire"]
+    "next": [
+      "ActRightFire"
+    ]
   },
-
   "Step13Move": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["前往戈壁最深处", "和拉扎罗夫会合"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "前往戈壁最深处",
+          "和拉扎罗夫会合"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActMoveToward"]
+    "next": [
+      "ActMoveToward"
+    ]
   },
-
   "Step14FinalBoss": {
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [90, 85, 320, 80],
-        "expected": ["佣兵挟持了娜塔莎", "不要轻举妄动"]
+        "roi": [
+          90,
+          85,
+          320,
+          80
+        ],
+        "expected": [
+          "佣兵挟持了娜塔莎",
+          "不要轻举妄动"
+        ]
       }
     },
     "action": {
       "type": "Screencap",
-      "param": { "format": "png" }
+      "param": {
+        "format": "png"
+      }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActFinalBoss"]
+    "next": [
+      "ActFinalBoss"
+    ]
   },
-
   "ActTalkAdvance": {
     "action": "Click",
-    "target": [640, 387],
+    "target": [
+      640,
+      387
+    ],
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "post_delay": 600,
     "next": []
   },
-
   "ActMoveToward": {
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["AnchorDistNear", "AnchorDistFar", "MoveUp"]
+    "next": [
+      "AnchorDistNear",
+      "AnchorDistFar",
+      "MoveUp"
+    ]
   },
-
   "ActBowOrFlame": {
     "action": "LongPress",
-    "target": [1011, 271],
+    "target": [
+      1011,
+      271
+    ],
     "duration": 1500,
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["StepSnap"]
+    "next": [
+      "StepSnap"
+    ]
   },
-
   "ActStormPhase": {
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["ActOuterFire"]
+    "next": [
+      "ActOuterFire"
+    ]
   },
-
   "ActTacticHold": {
     "action": "Click",
-    "target": [1136, 180],
+    "target": [
+      1136,
+      180
+    ],
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "post_delay": 400,
-    "next": ["ActFlameLeft"]
+    "next": [
+      "ActFlameLeft"
+    ]
   },
-
   "ActFinalBoss": {
     "action": "LongPress",
-    "target": [1174, 300],
+    "target": [
+      1174,
+      300
+    ],
     "duration": 8300,
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["StepSnap"]
+    "next": [
+      "StepSnap"
+    ]
   }
 }
