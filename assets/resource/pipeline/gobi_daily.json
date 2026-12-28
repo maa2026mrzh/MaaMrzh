@@ -19,7 +19,6 @@
       "[JumpBack]PopupClose",
       "[JumpBack]LoadingWait",
       "[JumpBack]NetRetry",
-      "[JumpBack]DialogText",
       "[JumpBack]Step01Talk",
       "[JumpBack]Step02Move",
       "[JumpBack]Step03Patrol",
@@ -34,11 +33,8 @@
       "[JumpBack]Step12MiniBoss",
       "[JumpBack]Step13Move",
       "[JumpBack]Step14FinalBoss",
-      "[JumpBack]FightCheck",
-      "[JumpBack]GuideLeft",
-      "[JumpBack]GuideCenter",
-      "[JumpBack]GuideRight",
-      "[JumpBack]MoveUp"
+      "[JumpBack]AnchorDistNear",
+      "[JumpBack]AnchorDistFar"
     ]
   },
 
@@ -46,7 +42,7 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [300, 100, 1000, 420],
+        "roi": [300, 100, 680, 320],
         "expected": ["胜利", "任务完成", "结算", "获得奖励", "挑战时长"]
       }
     },
@@ -63,8 +59,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "和拉扎罗夫交谈，了解任务目标"
+        "roi": [90, 85, 320, 80],
+        "expected": ["拉扎罗夫交谈", "了解任务目"]
       }
     },
     "action": {
@@ -80,8 +76,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "继续前进，深入戈壁"
+        "roi": [90, 85, 320, 80],
+        "expected": ["继续前进", "深入戈壁"]
       }
     },
     "action": {
@@ -97,8 +93,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "击败巡逻佣兵"
+        "roi": [90, 85, 320, 80],
+        "expected": ["击败巡逻佣兵"]
       }
     },
     "action": {
@@ -114,8 +110,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "了解下一步行动目标"
+        "roi": [90, 85, 320, 80],
+        "expected": ["了解下一步行动目标"]
       }
     },
     "action": {
@@ -131,8 +127,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "击败守卫佣兵，和拉扎罗夫一起突入沙堡"
+        "roi": [90, 85, 320, 80],
+        "expected": ["击败守卫佣兵", "突入沙堡"]
       }
     },
     "action": {
@@ -148,8 +144,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "前往中心建筑寻找娜塔莎"
+        "roi": [90, 85, 320, 80],
+        "expected": ["前往中心建筑", "寻找娜塔莎"]
       }
     },
     "action": {
@@ -165,8 +161,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "娜塔莎不见踪影|难民似乎有话要说"
+        "roi": [90, 85, 320, 80],
+        "expected": ["娜塔莎不见踪影", "难民似乎有话要说"]
       }
     },
     "action": {
@@ -182,8 +178,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "第2波感染者即将来临"
+        "roi": [90, 85, 320, 80],
+        "expected": ["第2波感染者"]
       }
     },
     "action": {
@@ -199,8 +195,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "第3波感染者即将来临"
+        "roi": [90, 85, 320, 80],
+        "expected": ["第3波感染者"]
       }
     },
     "action": {
@@ -216,8 +212,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "第4波感染者即将来临"
+        "roi": [90, 85, 320, 80],
+        "expected": ["第4波感染者"]
       }
     },
     "action": {
@@ -233,8 +229,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "击败不断袭来的感染者，保护"
+        "roi": [90, 85, 320, 80],
+        "expected": ["击败不断袭来的感染者", "保护"]
       }
     },
     "action": {
@@ -250,8 +246,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "击败特殊感染体"
+        "roi": [90, 85, 320, 80],
+        "expected": ["击败特殊感染体"]
       }
     },
     "action": {
@@ -267,8 +263,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "前往戈壁最深处，和拉扎罗夫会合"
+        "roi": [90, 85, 320, 80],
+        "expected": ["前往戈壁最深处", "和拉扎罗夫会合"]
       }
     },
     "action": {
@@ -284,8 +280,8 @@
     "recognition": {
       "type": "OCR",
       "param": {
-        "roi": [30, 30, 420, 140],
-        "expected": "佣兵挟持了娜塔莎，不要轻举妄动"
+        "roi": [90, 85, 320, 80],
+        "expected": ["佣兵挟持了娜塔莎", "不要轻举妄动"]
       }
     },
     "action": {
@@ -299,7 +295,7 @@
 
   "ActTalkAdvance": {
     "action": "Click",
-    "target": [804, 487],
+    "target": [640, 387],
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "post_delay": 600,
@@ -309,12 +305,12 @@
   "ActMoveToward": {
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
-    "next": ["GuideLeft", "GuideCenter", "GuideRight", "MoveUp"]
+    "next": ["AnchorDistNear", "AnchorDistFar", "MoveUp"]
   },
 
   "ActBowOrFlame": {
     "action": "LongPress",
-    "target": [1271, 341],
+    "target": [1011, 271],
     "duration": 1500,
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
@@ -329,7 +325,7 @@
 
   "ActTacticHold": {
     "action": "Click",
-    "target": [1428, 226],
+    "target": [1136, 180],
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "post_delay": 400,
@@ -338,28 +334,10 @@
 
   "ActFinalBoss": {
     "action": "LongPress",
-    "target": [1476, 378],
+    "target": [1174, 300],
     "duration": 8300,
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "next": ["StepSnap"]
-  },
-
-  "FightCheck": {
-    "recognition": {
-      "type": "ColorMatch",
-      "param": {
-        "roi": [880, 260, 400, 140],
-        "method": 40,
-        "lower": [0, 140, 100],
-        "upper": [12, 255, 255],
-        "count": 30,
-        "connected": false
-      }
-    },
-    "action": "DoNothing",
-    "pre_wait_freezes": 0,
-    "post_wait_freezes": 0,
-    "next": ["ActFlameLeft"]
   }
 }
