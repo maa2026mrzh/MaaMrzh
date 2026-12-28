@@ -13,7 +13,7 @@
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "timeout": -1,
-    "rate_limit": 1500,
+    "rate_limit": 1000,
     "next": [
       "[JumpBack]ObsDialog",
       "[JumpBack]ObsFinish",
