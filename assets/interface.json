@@ -2,7 +2,7 @@
     "interface_version": 2,
     "name": "MaaMrzh",
     "label": "明日之后日常",
-    "version": "0.2.3",
+    "version": "0.2.4",
     "github": "https://github.com/maa2026mrzh/MaaMrzh",
     "controller": [
         {
@@ -40,6 +40,10 @@
         {
             "name": "调试4-战斗循环",
             "entry": "DebugFight"
+        },
+        {
+            "name": "观察记录-手动跑",
+            "entry": "ObsStart"
         }
     ]
 }
