@@ -95,7 +95,8 @@
     "post_wait_freezes": 0,
     "next": [
       "AnchorDistNear",
-      "AnchorDistFar"
+      "AnchorDistFar",
+      "MoveUp"
     ]
   },
   "Step02Move": {
