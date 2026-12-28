@@ -13,11 +13,9 @@
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "timeout": -1,
-    "rate_limit": 1000,
+    "rate_limit": 1700,
     "next": [
       "[JumpBack]ObsCall",
-      "[JumpBack]ObsDialog",
-      "[JumpBack]ObsFinish",
       "[JumpBack]ObsStage",
       "ObsTick",
       "ObsStop"
@@ -29,14 +27,14 @@
       "type": "Screencap",
       "param": {
         "format": "jpg",
-        "quality": 88
+        "quality": 70
       }
     },
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "pre_delay": 0,
     "post_delay": 0,
-    "max_hit": 160,
+    "max_hit": 400,
     "next": [
       "ObsMain"
     ]
@@ -56,78 +54,13 @@
       "type": "OCR",
       "param": {
         "roi": [
-          30,
-          70,
-          400,
-          110
+          80,
+          78,
+          300,
+          72
         ],
         "expected": [
           "召集队友"
-        ]
-      }
-    },
-    "action": {
-      "type": "Screencap",
-      "param": {
-        "format": "png"
-      }
-    },
-    "pre_wait_freezes": 0,
-    "post_wait_freezes": 0,
-    "pre_delay": 0,
-    "post_delay": 0,
-    "max_hit": 3,
-    "next": []
-  },
-  "ObsDialog": {
-    "recognition": {
-      "type": "OCR",
-      "param": {
-        "roi": [
-          420,
-          430,
-          440,
-          180
-        ],
-        "expected": [
-          "拉扎罗夫",
-          "娜塔莎",
-          "交谈",
-          "继续",
-          "我知道了",
-          "前往"
-        ]
-      }
-    },
-    "action": {
-      "type": "Screencap",
-      "param": {
-        "format": "png"
-      }
-    },
-    "pre_wait_freezes": 0,
-    "post_wait_freezes": 0,
-    "pre_delay": 0,
-    "post_delay": 0,
-    "max_hit": 5,
-    "next": []
-  },
-  "ObsFinish": {
-    "recognition": {
-      "type": "OCR",
-      "param": {
-        "roi": [
-          300,
-          100,
-          680,
-          320
-        ],
-        "expected": [
-          "胜利",
-          "任务完成",
-          "结算",
-          "获得奖励",
-          "挑战时长"
         ]
       }
     },
@@ -149,25 +82,20 @@
       "type": "OCR",
       "param": {
         "roi": [
-          30,
-          70,
-          400,
-          110
+          80,
+          78,
+          300,
+          72
         ],
-        "expected": "拉扎罗夫交谈|了解任务目|继续前进|深入戈壁|击败巡逻佣兵|了解下一步行动目标|击败守卫佣兵|突入沙堡|前往中心建筑|寻找娜塔莎|娜塔莎不见踪影|难民似乎有话要说|第2波感染者|第3波感染者|第4波感染者|击败不断袭来的感染者|保护|击败特殊感染体|前往戈壁最深处|和拉扎罗夫会合|佣兵挟持|不要轻举妄动|召集队友"
+        "expected": "拉扎罗夫交谈|了解任务目|继续前进|深入戈壁|击败巡逻佣兵|了解下一步行动目标|击败守卫佣兵|突入沙堡|前往中心建筑|寻找娜塔莎|娜塔莎不见踪影|难民似乎有话要说|第2波感染者|第3波感染者|第4波感染者|击败不断袭来的感染者|保护|击败特殊感染体|前往戈壁最深处|和拉扎罗夫会合|佣兵挟持|不要轻举妄动|召集队友|挑战时长"
       }
     },
-    "action": {
-      "type": "Screencap",
-      "param": {
-        "format": "png"
-      }
-    },
+    "action": "DoNothing",
     "pre_wait_freezes": 0,
     "post_wait_freezes": 0,
     "pre_delay": 0,
     "post_delay": 0,
-    "max_hit": 14,
+    "max_hit": 9999,
     "next": []
   }
 }
