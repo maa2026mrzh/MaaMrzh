@@ -1,0 +1,1582 @@
+{
+  "NavStart": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 800,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavLoop": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": "DoNothing",
+    "timeout": 600000,
+    "rate_limit": 600,
+    "next": [
+      "NavAtN13",
+      "NavAtN12",
+      "NavAtN11",
+      "NavAtN10",
+      "NavAtN09",
+      "NavAtN08",
+      "NavAtN07",
+      "NavAtN06",
+      "NavAtN05",
+      "NavAtN04",
+      "NavAtN03",
+      "NavAtN02",
+      "NavAtN01",
+      "NavStop"
+    ]
+  },
+  "NavAtN01": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N01.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN01"
+    ]
+  },
+  "NavActN01": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushNW"
+    ]
+  },
+  "NavAtN02": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N02.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN02"
+    ]
+  },
+  "NavActN02": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushW"
+    ]
+  },
+  "NavAtN03": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N03.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN03"
+    ]
+  },
+  "NavActN03": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushNE"
+    ]
+  },
+  "NavAtN04": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N04.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN04"
+    ]
+  },
+  "NavActN04": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushN"
+    ]
+  },
+  "NavAtN05": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N05.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN05"
+    ]
+  },
+  "NavActN05": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushE"
+    ]
+  },
+  "NavAtN06": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N06.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN06"
+    ]
+  },
+  "NavActN06": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushE"
+    ]
+  },
+  "NavAtN07": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N07.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN07"
+    ]
+  },
+  "NavActN07": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushE"
+    ]
+  },
+  "NavAtN08": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N08.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN08"
+    ]
+  },
+  "NavActN08": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushE"
+    ]
+  },
+  "NavAtN09": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N09.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN09"
+    ]
+  },
+  "NavActN09": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushSE"
+    ]
+  },
+  "NavAtN10": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N10.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN10"
+    ]
+  },
+  "NavActN10": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushNW"
+    ]
+  },
+  "NavAtN11": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N11.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN11"
+    ]
+  },
+  "NavActN11": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushW"
+    ]
+  },
+  "NavAtN12": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N12.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN12"
+    ]
+  },
+  "NavActN12": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushSE"
+    ]
+  },
+  "NavAtN13": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N13.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavActN13"
+    ]
+  },
+  "NavActN13": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": "DoNothing",
+    "next": [
+      "NavPushSE"
+    ]
+  },
+  "NavPushNDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavPushNMove"
+    ]
+  },
+  "NavPushNMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 900,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          265,
+          490
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavPushNUp"
+    ]
+  },
+  "NavPushNUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavPushNEDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavPushNEMove"
+    ]
+  },
+  "NavPushNEMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 900,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          304,
+          506
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavPushNEUp"
+    ]
+  },
+  "NavPushNEUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavPushEDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavPushEMove"
+    ]
+  },
+  "NavPushEMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 900,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          320,
+          545
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavPushEUp"
+    ]
+  },
+  "NavPushEUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavPushSEDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavPushSEMove"
+    ]
+  },
+  "NavPushSEMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 900,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          304,
+          584
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavPushSEUp"
+    ]
+  },
+  "NavPushSEUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavPushSDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavPushSMove"
+    ]
+  },
+  "NavPushSMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 900,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          265,
+          600
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavPushSUp"
+    ]
+  },
+  "NavPushSUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavPushSWDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavPushSWMove"
+    ]
+  },
+  "NavPushSWMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 900,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          226,
+          584
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavPushSWUp"
+    ]
+  },
+  "NavPushSWUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavPushWDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavPushWMove"
+    ]
+  },
+  "NavPushWMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 900,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          210,
+          545
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavPushWUp"
+    ]
+  },
+  "NavPushWUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavPushNWDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavPushNWMove"
+    ]
+  },
+  "NavPushNWMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 900,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          226,
+          506
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavPushNWUp"
+    ]
+  },
+  "NavPushNWUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 150,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavLoop"
+    ]
+  },
+  "NavCalibStart": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 500,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibN"
+    ]
+  },
+  "NavCalibN": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibNDown"
+    ]
+  },
+  "NavCalibNDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavCalibNMove"
+    ]
+  },
+  "NavCalibNMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          265,
+          490
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibNUp"
+    ]
+  },
+  "NavCalibNUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 300,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibNE"
+    ]
+  },
+  "NavCalibNE": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibNEDown"
+    ]
+  },
+  "NavCalibNEDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavCalibNEMove"
+    ]
+  },
+  "NavCalibNEMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          304,
+          506
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibNEUp"
+    ]
+  },
+  "NavCalibNEUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 300,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibE"
+    ]
+  },
+  "NavCalibE": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibEDown"
+    ]
+  },
+  "NavCalibEDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavCalibEMove"
+    ]
+  },
+  "NavCalibEMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          320,
+          545
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibEUp"
+    ]
+  },
+  "NavCalibEUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 300,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibSE"
+    ]
+  },
+  "NavCalibSE": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibSEDown"
+    ]
+  },
+  "NavCalibSEDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavCalibSEMove"
+    ]
+  },
+  "NavCalibSEMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          304,
+          584
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibSEUp"
+    ]
+  },
+  "NavCalibSEUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 300,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibS"
+    ]
+  },
+  "NavCalibS": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibSDown"
+    ]
+  },
+  "NavCalibSDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavCalibSMove"
+    ]
+  },
+  "NavCalibSMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          265,
+          600
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibSUp"
+    ]
+  },
+  "NavCalibSUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 300,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibSW"
+    ]
+  },
+  "NavCalibSW": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibSWDown"
+    ]
+  },
+  "NavCalibSWDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavCalibSWMove"
+    ]
+  },
+  "NavCalibSWMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          226,
+          584
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibSWUp"
+    ]
+  },
+  "NavCalibSWUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 300,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibW"
+    ]
+  },
+  "NavCalibW": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibWDown"
+    ]
+  },
+  "NavCalibWDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavCalibWMove"
+    ]
+  },
+  "NavCalibWMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          210,
+          545
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibWUp"
+    ]
+  },
+  "NavCalibWUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 300,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibNW"
+    ]
+  },
+  "NavCalibNW": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "next": [
+      "NavCalibNWDown"
+    ]
+  },
+  "NavCalibNWDown": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "next": [
+      "NavCalibNWMove"
+    ]
+  },
+  "NavCalibNWMove": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          226,
+          506
+        ],
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavCalibNWUp"
+    ]
+  },
+  "NavCalibNWUp": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 300,
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "next": [
+      "NavStop"
+    ]
+  },
+  "NavStop": {
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": "StopTask",
+    "next": []
+  }
+}
