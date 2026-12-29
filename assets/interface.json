@@ -2,7 +2,7 @@
     "interface_version": 2,
     "name": "MaaMrzh",
     "label": "明日之后日常",
-    "version": "0.2.10",
+    "version": "0.2.11",
     "github": "https://github.com/maa2026mrzh/MaaMrzh",
     "controller": [
         {
@@ -44,6 +44,18 @@
         {
             "name": "观察记录-手动跑",
             "entry": "ObsStart"
+        },
+        {
+            "name": "观察A-开局到深入戈壁",
+            "entry": "ObsAStart"
+        },
+        {
+            "name": "观察B-深入戈壁到清群怪",
+            "entry": "ObsBStart"
+        },
+        {
+            "name": "观察C-大小Boss到结算",
+            "entry": "ObsCStart"
         }
     ]
 }

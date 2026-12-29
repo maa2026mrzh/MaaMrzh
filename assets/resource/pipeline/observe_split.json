@@ -1,0 +1,506 @@
+{
+  "ObsAStart": {
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsAWait"
+    ]
+  },
+  "ObsAWait": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "和拉扎罗夫交谈|了解任务目"
+      }
+    },
+    "timeout": 300000,
+    "rate_limit": 1200,
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsATick"
+    ]
+  },
+  "ObsAMain": {
+    "timeout": -1,
+    "rate_limit": 2100,
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsATick",
+      "ObsAStop"
+    ]
+  },
+  "ObsATick": {
+    "recognition": "DirectHit",
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "jpg",
+        "quality": 60
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 600,
+    "post_delay": 0,
+    "max_hit": 40,
+    "next": [
+      "ObsAEnd",
+      "ObsACall",
+      "ObsAStage",
+      "ObsAMain"
+    ]
+  },
+  "ObsAEnd": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "深入戈壁"
+      }
+    },
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "next": [
+      "ObsAStop"
+    ]
+  },
+  "ObsACall": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          60,
+          190,
+          320,
+          90
+        ],
+        "expected": "召集队友"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 3,
+    "next": [
+      "ObsAMain"
+    ]
+  },
+  "ObsAStage": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "拉扎罗夫交谈|了解任务目|继续前进|深入戈壁|击败巡逻佣兵|了解下一步|击败守卫佣兵|突入沙堡|前往中心建筑|寻找娜塔莎|娜塔莎不见踪影|难民似乎有话要说|第2波感染者|第3波感染者|第4波感染者|击败不断袭来的感染者|保护|击败特殊感染体|前往戈壁最深处|和拉扎罗夫会合|佣兵挟持|不要轻举妄动|召集队友|召集冷却|挑战时长|伤害结算中|最后一击|污沼感染体|鼠鼠感染体|腰鼠感染体"
+      }
+    },
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 9999,
+    "next": [
+      "ObsAMain"
+    ]
+  },
+  "ObsAStop": {
+    "recognition": "DirectHit",
+    "action": "StopTask",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 1,
+    "next": []
+  },
+  "ObsBStart": {
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsBWait"
+    ]
+  },
+  "ObsBWait": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "继续前进|深入戈壁|击败巡逻佣兵|了解下一步|击败守卫佣兵|突入沙堡|前往中心建筑|寻找娜塔莎|娜塔莎不见踪影|难民似乎有话要说|第2波感染者|第3波感染者|第4波感染者|击败不断袭来的感染者|保护"
+      }
+    },
+    "timeout": 300000,
+    "rate_limit": 1200,
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsBTick"
+    ]
+  },
+  "ObsBMain": {
+    "timeout": -1,
+    "rate_limit": 2100,
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsBTick",
+      "ObsBStop"
+    ]
+  },
+  "ObsBTick": {
+    "recognition": "DirectHit",
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "jpg",
+        "quality": 60
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 600,
+    "post_delay": 0,
+    "max_hit": 140,
+    "next": [
+      "ObsBEnd",
+      "ObsBCall",
+      "ObsBStage",
+      "ObsBMain"
+    ]
+  },
+  "ObsBEnd": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "击败特殊感染体|污沼感染体"
+      }
+    },
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1500,
+    "next": [
+      "ObsBStop"
+    ]
+  },
+  "ObsBCall": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          60,
+          190,
+          320,
+          90
+        ],
+        "expected": "召集队友"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 3,
+    "next": [
+      "ObsBMain"
+    ]
+  },
+  "ObsBStage": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "拉扎罗夫交谈|了解任务目|继续前进|深入戈壁|击败巡逻佣兵|了解下一步|击败守卫佣兵|突入沙堡|前往中心建筑|寻找娜塔莎|娜塔莎不见踪影|难民似乎有话要说|第2波感染者|第3波感染者|第4波感染者|击败不断袭来的感染者|保护|击败特殊感染体|前往戈壁最深处|和拉扎罗夫会合|佣兵挟持|不要轻举妄动|召集队友|召集冷却|挑战时长|伤害结算中|最后一击|污沼感染体|鼠鼠感染体|腰鼠感染体"
+      }
+    },
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 9999,
+    "next": [
+      "ObsBMain"
+    ]
+  },
+  "ObsBStop": {
+    "recognition": "DirectHit",
+    "action": "StopTask",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 1,
+    "next": []
+  },
+  "ObsCStart": {
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsCWait"
+    ]
+  },
+  "ObsCWait": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "击败特殊感染体|污沼感染体|前往戈壁最深处|召集队友|召集冷却|佣兵挟持|不要轻举妄动"
+      }
+    },
+    "timeout": 300000,
+    "rate_limit": 1200,
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsCTick"
+    ]
+  },
+  "ObsCMain": {
+    "timeout": -1,
+    "rate_limit": 2100,
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsCTick",
+      "ObsCStop"
+    ]
+  },
+  "ObsCTick": {
+    "recognition": "DirectHit",
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "jpg",
+        "quality": 60
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 600,
+    "post_delay": 0,
+    "max_hit": 90,
+    "next": [
+      "ObsCEnd",
+      "ObsCCall",
+      "ObsCStage",
+      "ObsCMain"
+    ]
+  },
+  "ObsCEnd": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "挑战时长"
+      }
+    },
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "ObsCSettle1"
+    ]
+  },
+  "ObsCSettle1": {
+    "recognition": "DirectHit",
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "jpg",
+        "quality": 60
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 1300,
+    "post_delay": 0,
+    "max_hit": 1,
+    "next": [
+      "ObsCSettle2"
+    ]
+  },
+  "ObsCSettle2": {
+    "recognition": "DirectHit",
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "jpg",
+        "quality": 60
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 1300,
+    "post_delay": 0,
+    "max_hit": 1,
+    "next": [
+      "ObsCSettle3"
+    ]
+  },
+  "ObsCSettle3": {
+    "recognition": "DirectHit",
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "jpg",
+        "quality": 60
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 1300,
+    "post_delay": 0,
+    "max_hit": 1,
+    "next": [
+      "ObsCStop"
+    ]
+  },
+  "ObsCCall": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          60,
+          190,
+          320,
+          90
+        ],
+        "expected": "召集队友"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 3,
+    "next": [
+      "ObsCMain"
+    ]
+  },
+  "ObsCStage": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": "拉扎罗夫交谈|了解任务目|继续前进|深入戈壁|击败巡逻佣兵|了解下一步|击败守卫佣兵|突入沙堡|前往中心建筑|寻找娜塔莎|娜塔莎不见踪影|难民似乎有话要说|第2波感染者|第3波感染者|第4波感染者|击败不断袭来的感染者|保护|击败特殊感染体|前往戈壁最深处|和拉扎罗夫会合|佣兵挟持|不要轻举妄动|召集队友|召集冷却|挑战时长|伤害结算中|最后一击|污沼感染体|鼠鼠感染体|腰鼠感染体"
+      }
+    },
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 9999,
+    "next": [
+      "ObsCMain"
+    ]
+  },
+  "ObsCStop": {
+    "recognition": "DirectHit",
+    "action": "StopTask",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "max_hit": 1,
+    "next": []
+  }
+}
