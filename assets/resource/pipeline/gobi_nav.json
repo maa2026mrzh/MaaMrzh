@@ -23,6 +23,7 @@
     "timeout": 600000,
     "rate_limit": 600,
     "next": [
+      "NavAtN14",
       "NavAtN13",
       "NavAtN12",
       "NavAtN11",
@@ -35,8 +36,7 @@
       "NavAtN04",
       "NavAtN03",
       "NavAtN02",
-      "NavAtN01",
-      "NavStop"
+      "NavAtN01"
     ]
   },
   "NavAtN01": {
@@ -1578,5 +1578,36 @@
     "post_delay": 0,
     "action": "StopTask",
     "next": []
+  },
+  "NavAtN14": {
+    "recognition": {
+      "type": "FeatureMatch",
+      "param": {
+        "template": "nav/N14.png",
+        "roi": [
+          1042,
+          11,
+          140,
+          140
+        ],
+        "count": 20,
+        "ratio": 0.75,
+        "detector": "SIFT",
+        "order_by": "Score"
+      }
+    },
+    "action": {
+      "type": "Screencap",
+      "param": {
+        "format": "png"
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 100,
+    "next": [
+      "NavStop"
+    ]
   }
 }
