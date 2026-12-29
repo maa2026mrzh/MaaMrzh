@@ -1,0 +1,495 @@
+{
+  "G5Start": {
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 1000,
+    "next": [
+      "G5WaitS1"
+    ]
+  },
+  "G5WaitS1": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "继续前进",
+          "深入戈壁"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "timeout": 300000,
+    "rate_limit": 800,
+    "action": "DoNothing",
+    "next": [
+      "G5S1Loop"
+    ]
+  },
+  "G5S1Loop": {
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "timeout": 180000,
+    "rate_limit": 400,
+    "next": [
+      "G5S1Walk",
+      "G5S1Leave"
+    ]
+  },
+  "G5S1Walk": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "继续前进",
+          "深入戈壁"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": "DoNothing",
+    "next": [
+      "G5S1Down"
+    ]
+  },
+  "G5S1Down": {
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S1Push"
+    ]
+  },
+  "G5S1Push": {
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          265,
+          490
+        ],
+        "contact": 0
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 600,
+    "next": [
+      "G5S1Up"
+    ]
+  },
+  "G5S1Up": {
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S1Loop"
+    ]
+  },
+  "G5S1Leave": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "击败巡逻佣兵"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": "DoNothing",
+    "next": [
+      "G5S2FaceCheck"
+    ]
+  },
+  "G5S2FaceCheck": {
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S2FireDown"
+    ]
+  },
+  "G5S2FireDown": {
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          112,
+          372
+        ],
+        "contact": 1,
+        "auto_up": true
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S2Loop"
+    ]
+  },
+  "G5S2Loop": {
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "timeout": 180000,
+    "rate_limit": 400,
+    "next": [
+      "G5S2Walk",
+      "G5S2Leave"
+    ]
+  },
+  "G5S2Walk": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "击败巡逻佣兵"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": "DoNothing",
+    "next": [
+      "G5S2Down"
+    ]
+  },
+  "G5S2Down": {
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S2Push"
+    ]
+  },
+  "G5S2Push": {
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          265,
+          490
+        ],
+        "contact": 0
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 600,
+    "next": [
+      "G5S2Up"
+    ]
+  },
+  "G5S2Up": {
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S2Loop"
+    ]
+  },
+  "G5S2Leave": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "继续前进",
+          "深入戈壁"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": "DoNothing",
+    "next": [
+      "G5S2FireUp"
+    ]
+  },
+  "G5S2FireUp": {
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 1
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S3Loop"
+    ]
+  },
+  "G5S3Loop": {
+    "action": "DoNothing",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "timeout": 180000,
+    "rate_limit": 400,
+    "next": [
+      "G5S3Walk",
+      "G5S3Leave"
+    ]
+  },
+  "G5S3Walk": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "继续前进",
+          "深入戈壁"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": "DoNothing",
+    "next": [
+      "G5S3Down"
+    ]
+  },
+  "G5S3Down": {
+    "action": {
+      "type": "TouchDown",
+      "param": {
+        "target": [
+          265,
+          545
+        ],
+        "contact": 0,
+        "auto_up": true
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S3Push"
+    ]
+  },
+  "G5S3Push": {
+    "action": {
+      "type": "TouchMove",
+      "param": {
+        "target": [
+          265,
+          490
+        ],
+        "contact": 0
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 600,
+    "next": [
+      "G5S3Up"
+    ]
+  },
+  "G5S3Up": {
+    "action": {
+      "type": "TouchUp",
+      "param": {
+        "contact": 0
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": [
+      "G5S3Loop"
+    ]
+  },
+  "G5S3Leave": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "和拉扎罗夫对话",
+          "了解下一步"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "action": "DoNothing",
+    "next": [
+      "G5S4Wait"
+    ]
+  },
+  "G5S4Wait": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "和拉扎罗夫对话",
+          "了解下一步"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "timeout": 180000,
+    "rate_limit": 800,
+    "action": "DoNothing",
+    "next": [
+      "G5S5Wait"
+    ]
+  },
+  "G5S5Wait": {
+    "recognition": {
+      "type": "OCR",
+      "param": {
+        "roi": [
+          80,
+          78,
+          300,
+          72
+        ],
+        "expected": [
+          "击败守卫佣兵",
+          "突入沙堡"
+        ]
+      }
+    },
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "timeout": 180000,
+    "rate_limit": 800,
+    "action": "DoNothing",
+    "next": [
+      "G5Stop"
+    ]
+  },
+  "G5Stop": {
+    "action": "StopTask",
+    "pre_wait_freezes": 0,
+    "post_wait_freezes": 0,
+    "pre_delay": 0,
+    "post_delay": 0,
+    "next": []
+  }
+}

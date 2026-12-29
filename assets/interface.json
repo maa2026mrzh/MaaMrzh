@@ -2,7 +2,7 @@
     "interface_version": 2,
     "name": "MaaMrzh",
     "label": "明日之后日常",
-    "version": "0.2.11",
+    "version": "0.2.12",
     "github": "https://github.com/maa2026mrzh/MaaMrzh",
     "controller": [
         {
@@ -56,6 +56,10 @@
         {
             "name": "观察C-大小Boss到结算",
             "entry": "ObsCStart"
+        },
+        {
+            "name": "调试5-前五阶段(S0~S4)",
+            "entry": "G5Start"
         }
     ]
 }
